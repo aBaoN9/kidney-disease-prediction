@@ -1,0 +1,9 @@
+# Web Framework
+fastapi
+uvicorn
+
+# Model Libraries
+joblib
+pandas
+numpy
+xgboost # BẮT BUỘC phải có
